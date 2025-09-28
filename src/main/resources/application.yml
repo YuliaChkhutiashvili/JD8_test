@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ecommerce-demo
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+
+jwt:
+  secret: SecretKeyForJWTExample   # ключ для подписи JWT
+  expiration-ms: 86400000          # 24 часа в миллисекундах
+
+logging:
+  level:
+    root: INFO
+    com.example.demo: DEBUG
